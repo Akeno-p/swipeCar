@@ -1,0 +1,38 @@
+# Unity が自動生成するフォルダ（再生成できるので管理しない）
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# エディタ（VS Code / Visual Studio / Rider）が生成するファイル
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unityproj
+.vs/
+.idea/
+.vscode/
+
+# ビルド成果物
+*.apk
+*.aab
+*.unitypackage
+*.app
+/[Aa]ssets/[Ss]treamingAssets/aa*
+
+# クラッシュレポートなど
+sysinfo.txt
+crashlytics-build.properties
+
+# macOS
+.DS_Store
