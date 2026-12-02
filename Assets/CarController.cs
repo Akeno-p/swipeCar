@@ -13,6 +13,8 @@ public class CarController : MonoBehaviour
     float cary;
     GameObject car;
 
+    float carStopSpeed = 0.0001f;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -37,7 +39,7 @@ public class CarController : MonoBehaviour
             float swiperLength = endPos.x - this.startPos.x;
 
             this.speed = swiperLength / 1000.0f;
-            Debug.Log(swiperLength);
+            this.GetComponent<AudioSource>().Play();
             this.gametry = true;
         }
 
@@ -45,8 +47,9 @@ public class CarController : MonoBehaviour
         transform.Translate(this.speed,0,0);
         this.speed *= 0.98f;
 
-        if(this.speed < 0.0001f && this.director.gameclear == false && this.gametry == true)
+        if(this.speed < carStopSpeed && this.director.gameclear == false && this.gametry == true)
         {
+            this.GetComponent<AudioSource>().Stop();
             this.director.car.transform.position = new Vector2(this.carx,this.cary);
             this.gametry = false;
         }
